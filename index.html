@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<head>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Peter Amos">
+<title>Score Tracker</title>
+<link href="./output.css" rel="stylesheet">
+</head>
+<body>
+    <div class="max-w-3xl mx-auto px-4">
+    <header class="flex flex-col p-4 mt-3 text-xl text-center">
+    <h1 class="text-2xl font-bold mb-1">My Class Score Tracker</h1>
+    <p class="text-sm text-gray-600">track student scores and see class progress at a glance</p>
+    </header>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-2">
+        <div class="bg-blue-50 rounded-xl
+        p-4 text-center shadow">
+        <div id="totalStudents" class="text-xl font-bold">0</div> 
+            <p class="text-sm text-gray-500">Total Students</p>
+        </div>
+        <div class="bg-yellow-100 rounded-xl p-4 text-center shadow">
+        <div id="classAverage" class="text-xl font-bold">0</div>
+        <p class="text-sm text-gray-600">Class Average</p>
+        </div>
+        <div class="bg-green-100 rounded-xl p-4 text-center shadow">
+        <div id="totalPassed" class="font-bold text-xl">0</div>
+        <p class="text-gray-600 text-sm">Passed</p>
+        </div>
+    </div>
+    <main class="border border-gray-300 rounded-xl mt-3">
+        <label class="font-medium text-sm p-3">Student Name</label>
+        <input id="studentname" type="text" placeholder="Emma Johnson" class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-1 outline-none focus:border-orange-200">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            <div>
+                <label class="font-medium text-sm p-3">Subject</label>
+                <input id="subject" type="text" placeholder="Mathematics" class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-1 outline-none focus:border-orange-200">
+            </div>
+            <div>
+                <label class="font-medium text-sm p-3">Score</label>
+                <input id="scoreInput" type="number" placeholder="0-100" class="w-full border border-gray-300 rounded-lg px-3 py-2 mt-1 outline-none focus:border-orange-200">
+            </div>
+        </div>
+        <div>
+            <button id="addButton" class="bg-orange-500 rounded-lg w-full text-white p-2 hover:bg-orange-600 cursor-pointer">+ Add Student</button>
+        </div>
+    </main>
+    <section class="border border-blue-200 mt-2 p-4 rounded-lg text-sm" id="studentsList" class="space-y-3"></section>
+    <p id="emptyStudent" class="text-center text-gray-400 text-sm py-4">Add your first student</p>
+    </div>
+    <script src="score.js"></script>
+</body>
+</html>
